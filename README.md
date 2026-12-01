@@ -1,8 +1,5 @@
 # HoQ-weighted TOPSIS for 503B supplier selection - R reproduction
 
-R scripts that rebuild every calculation in `HOQ and TOPSIS 22.xlsm` from its
-inputs and check the results against the workbook's stored values.
-
 ## Setup
 1. Install R (4.2 or later) and a C++ compiler (Rtools on Windows; Xcode
    Command Line Tools on macOS).
